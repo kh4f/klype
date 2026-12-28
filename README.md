@@ -12,7 +12,7 @@
 
 - **Zero-runtime:** CSS extracted at build time — no runtime JS
 - **Zero-import:** no extra imports required in source files
-- **Zero-bloat:** the core is literally a [single line](https://github.com/kh4f/klype/blob/main/packages/klype/src/index.ts#L1) of code
+- **Zero-bloat:** the core is literally a [single line](https://github.com/kh4f/klype/blob/main/packages/klype/src/index.ts) of code
 - **Native CSS:** write plain, modern CSS
 - **Framework-agnostic:** works with any TSX framework or vanilla TypeScript
 - **Bundlers:** plugins for Vite and Next.js (Turbopack)
