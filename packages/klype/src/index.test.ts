@@ -1,6 +1,6 @@
 import { expect, test } from 'bun:test'
 
-import { extractCss } from './'
+import { extractCss } from '.'
 
 test('extractCss', () => {
 	expect(extractCss(`
