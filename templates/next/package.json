@@ -1,6 +1,6 @@
 {
-	"name": "voicss-next",
-	"description": "🧩 Voicss × Next.js Template",
+	"name": "klype-next",
+	"description": "🧩 Klype × Next.js Template",
 	"type": "module",
 	"scripts": {
 		"dev": "next",
@@ -24,7 +24,7 @@
 		"eslint": "^10.9.1",
 		"eslint-plugin-react-hooks": "^7.1.1",
 		"typescript": "^6.0.3",
-		"voicss": "workspace:*",
-		"voicss-eslint": "workspace:*"
+		"klype": "workspace:*",
+		"klype-eslint": "workspace:*"
 	}
 }

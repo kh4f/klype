@@ -2,12 +2,12 @@ import type { Plugin, ConfigObject } from '@eslint/core'
 
 import { indent, noMultipleEmptyLines, quoteStyle, spacing } from './rules'
 
-interface VoicssEslintPlugin extends Plugin {
+interface KlypeEslintPlugin extends Plugin {
 	configs: { recommended: ConfigObject }
 }
 
 const plugin: Plugin = {
-	meta: { name: 'voicss-eslint', version: '0.0.0' },
+	meta: { name: 'klype-eslint', version: '0.0.0' },
 	rules: {
 		indent,
 		spacing,
@@ -17,14 +17,14 @@ const plugin: Plugin = {
 }
 
 plugin.configs = { recommended: {
-	plugins: { voicss: plugin },
+	plugins: { klype: plugin },
 	rules: {
-		'voicss/indent': 'error',
-		'voicss/spacing': 'error',
-		'voicss/quote-style': ['error', 'single'],
-		'voicss/no-multiple-empty-lines': 'error',
+		'klype/indent': 'error',
+		'klype/spacing': 'error',
+		'klype/quote-style': ['error', 'single'],
+		'klype/no-multiple-empty-lines': 'error',
 		'@typescript-eslint/no-meaningless-void-operator': 'off',
 	},
 } }
 
-export default plugin as VoicssEslintPlugin
+export default plugin as KlypeEslintPlugin

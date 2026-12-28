@@ -1,26 +1,25 @@
 {
-	"name": "voicss-vscode",
-	"displayName": "Voicss — CSS in TS",
+	"name": "klype-vscode",
+	"displayName": "Klype",
 	"version": "0.3.2",
-	"description": "🎨 CSS Language Support for Voicss Blocks",
+	"description": "🎨 CSS Language Support for Klype Blocks",
 	"author": "kh4f",
 	"publisher": "kh4f",
 	"license": "MIT",
-	"repository": "https://github.com/kh4f/voicss",
-	"homepage": "https://github.com/kh4f/voicss/tree/main/packages/voicss-vscode",
-	"bugs": "https://github.com/kh4f/voicss/issues",
-	"keywords": ["voicss", "css-in-ts", "css-in-js", "typescript", "syntax-highlighting"],
+	"repository": "https://github.com/kh4f/klype",
+	"homepage": "https://github.com/kh4f/klype/tree/main/packages/klype-vscode",
+	"bugs": "https://github.com/kh4f/klype/issues",
+	"keywords": ["klype", "css-in-ts", "css-in-js", "typescript", "syntax-highlighting"],
 	"categories": ["Programming Languages", "Formatters", "Snippets", "Linters"],
-	"icon": "icon.png",
-	"galleryBanner": { "color": "#281C1A", "theme": "dark" },
+	"galleryBanner": { "color": "#ffffff", "theme": "dark" },
 	"engines": { "vscode": ">=1.136.0" },
-	"files": ["package.json", "README.md", "LICENSE", "CHANGELOG.md", "dist", "syntaxes", "icon.png"],
+	"files": ["package.json", "README.md", "LICENSE", "CHANGELOG.md", "dist", "syntaxes"],
 	"type": "module",
 	"main": "dist/client.mjs",
 	"activationEvents": ["onLanguage:typescript", "onLanguage:typescriptreact"],
 	"contributes": {
 		"grammars": [{
-			"scopeName": "voicss.css.injection",
+			"scopeName": "klype.css.injection",
 			"path": "syntaxes/injection.json",
 			"injectTo": ["source.ts", "source.tsx"],
 			"embeddedLanguages": { "meta.embedded.block.css": "css" }
@@ -30,8 +29,8 @@
 		"build": "tsdown",
 		"lint": "bun check && eslint",
 		"pack": "vsce package --no-dependencies --out dist",
-		"prepack": "cp ../../LICENSE . && sed -i 's/\"name\": \"voicss-vscode\"/\"name\": \"voicss\"/' package.json",
-		"postpack": "rm LICENSE && sed -i 's/\"name\": \"voicss\"/\"name\": \"voicss-vscode\"/' package.json"
+		"prepack": "cp ../../LICENSE . && sed -i 's/\"name\": \"klype-vscode\"/\"name\": \"klype\"/' package.json",
+		"postpack": "rm LICENSE && sed -i 's/\"name\": \"klype\"/\"name\": \"klype-vscode\"/' package.json"
 	},
 	"devDependencies": {
 		"@types/vscode": "^1.136.0",

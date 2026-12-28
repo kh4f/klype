@@ -4,7 +4,7 @@
 		"name": "Debug VS Code Extension",
 		"type": "extensionHost",
 		"request": "launch",
-		"preLaunchTask": "build voicss-vscode",
-		"args": ["--extensionDevelopmentPath=${workspaceFolder}/packages/voicss-vscode"]
+		"preLaunchTask": "build klype-vscode",
+		"args": ["--extensionDevelopmentPath=${workspaceFolder}/packages/klype-vscode"]
 	}]
 }

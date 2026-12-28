@@ -1,6 +1,6 @@
 import { defineConfig } from 'tsdown'
-import voicss from 'voicss/vite'
+import klype from 'klype/vite'
 
 export default defineConfig({
-	plugins: [voicss()],
+	plugins: [klype()],
 })

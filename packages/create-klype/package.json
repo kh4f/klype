@@ -1,0 +1,21 @@
+{
+	"name": "create-klype",
+	"version": "0.1.5",
+	"description": "🪄 Klype Project Scaffolder",
+	"author": "kh4f",
+	"license": "MIT",
+	"repository": "https://github.com/kh4f/klype",
+	"homepage": "https://github.com/kh4f/klype/tree/main/packages/create-klype",
+	"bugs": "https://github.com/kh4f/klype/issues",
+	"keywords": ["klype", "klype-template", "project-generator", "scaffold", "starter"],
+	"files": ["dist"],
+	"bin": "dist/index.mjs",
+	"scripts": {
+		"build": "tsdown",
+		"lint": "bun check && eslint"
+	},
+	"dependencies": {
+		"@clack/prompts": "^1.8.1",
+		"giget": "^3.3.1"
+	}
+}

@@ -1,6 +1,6 @@
-import { voicssTurboRule } from 'voicss/next'
+import { klypeTurboRule } from 'klype/next'
 import type { NextConfig } from 'next'
 
 export default {
-	turbopack: { rules: { ...voicssTurboRule } },
+	turbopack: { rules: { ...klypeTurboRule } },
 } satisfies NextConfig

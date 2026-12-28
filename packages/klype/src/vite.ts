@@ -4,12 +4,12 @@ import type { Plugin } from 'vite'
 import { extractCss } from './'
 
 const CSS_EXTRACTABLE_FILES = /\.(ts|tsx)$/
-const VIRTUAL_PREFIX = 'virtual:voicss/'
+const VIRTUAL_PREFIX = 'virtual:klype/'
 const RESOLVED_PREFIX = `\0${VIRTUAL_PREFIX}`
 const styles = new Map<string, string>()
 
 export default (): Plugin => ({
-	name: 'voicss-vite',
+	name: 'klype-vite',
 	enforce: 'pre',
 
 	resolveId(id) {

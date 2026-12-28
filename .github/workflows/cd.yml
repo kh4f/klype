@@ -27,11 +27,11 @@ jobs:
       - run: bun run build
 
       - run: npm stage publish
-        if: env.PACKAGE != 'voicss-vscode'
+        if: env.PACKAGE != 'klype-vscode'
         working-directory: packages/${{ env.PACKAGE }}
 
       - run: bun pack && bun vsce publish --packagePath dist/*.vsix
-        if: env.PACKAGE == 'voicss-vscode'
+        if: env.PACKAGE == 'klype-vscode'
         working-directory: packages/${{ env.PACKAGE }}
         env:
           VSCE_PAT: ${{ secrets.VSCE_PAT }}

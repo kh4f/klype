@@ -1,8 +1,8 @@
 {
 	"version": "2.0.0",
 	"tasks": [{
-		"label": "build voicss-vscode",
+		"label": "build klype-vscode",
 		"type": "shell",
-		"command": "bun -F voicss-vscode build",
+		"command": "bun -F klype-vscode build",
 	}]
 }

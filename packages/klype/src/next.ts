@@ -6,9 +6,9 @@ import type { NextConfig } from 'next'
 
 import { extractCss } from './'
 
-export const voicssTurboRule: Required<Required<NextConfig>['turbopack']>['rules'] = {
+export const klypeTurboRule: Required<Required<NextConfig>['turbopack']>['rules'] = {
 	'*': {
-		loaders: ['voicss/next'],
+		loaders: ['klype/next'],
 		condition: { all: [{ not: 'foreign' }, { path: /\.(ts|tsx)$/ }] },
 	},
 }
@@ -18,7 +18,7 @@ export default function (this: { resourcePath: string }, source: string): string
 	if (!css) return source
 
 	const fileHash = createHash('md5').update(this.resourcePath).digest('hex')
-	const cacheDir = resolve('node_modules', '.voicss')
+	const cacheDir = resolve('node_modules', '.klype')
 	const cssFilePath = join(cacheDir, `${fileHash}.css`)
 
 	mkdirSync(cacheDir, { recursive: true })

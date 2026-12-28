@@ -1,7 +1,7 @@
 import { Tiny5 } from 'next/font/google'
 import type { Metadata } from 'next'
 
-export const metadata: Metadata = { title: 'Voicss × Next' }
+export const metadata: Metadata = { title: 'Klype × Next' }
 const tiny5 = Tiny5({ variable: '--font-tiny5', weight: '400' })
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

@@ -1,12 +1,12 @@
 {
-	"name": "voicss",
+	"name": "klype",
 	"version": "0.2.1",
-	"description": "⚡ Ultra-Light Compile-Time CSS-in-TS",
+	"description": "🪶 Lightest Compile-Time CSS-in-TS",
 	"author": "kh4f",
 	"license": "MIT",
-	"repository": "https://github.com/kh4f/voicss",
-	"homepage": "https://github.com/kh4f/voicss",
-	"bugs": "https://github.com/kh4f/voicss/issues",
+	"repository": "https://github.com/kh4f/klype",
+	"homepage": "https://github.com/kh4f/klype",
+	"bugs": "https://github.com/kh4f/klype/issues",
 	"keywords": ["css-in-ts", "compile-time-css", "zero-runtime-css", "vite-plugin", "next-plugin"],
 	"files": ["dist", "README.md"],
 	"exports": {
