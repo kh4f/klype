@@ -10,11 +10,14 @@
 
 **Klype** /klaɪp/ is a lightweight compile-time CSS-in-TS toolkit that extracts `` void `css ...` `` blocks from `.ts(x)` files into native CSS.
 
-- **Zero-runtime:** styles are extracted at build time, no JS in production
-- **Native CSS:** write standard CSS with all modern features
-- **Modern bundlers:** first-class support for Next.js and Vite
-- **HMR:** instant style updates during development
-- **[VS Code extension](https://marketplace.visualstudio.com/items?itemName=kh4f.klype):** syntax highlighting, autocomplete, validation...
+- **Zero-runtime:** CSS extracted at build time — no runtime JS
+- **Zero-import:** no extra imports required in source files
+- **Zero-bloat:** the core is literally a [single line](https://github.com/kh4f/klype/blob/main/packages/klype/src/index.ts#L1) of code
+- **Native CSS:** write plain, modern CSS
+- **Framework-agnostic:** works with any TSX framework or vanilla TypeScript
+- **Bundlers:** plugins for Vite and Next.js (Turbopack)
+- **HMR:** edit CSS without component resets
+- **[VS Code plugin](https://marketplace.visualstudio.com/items?itemName=kh4f.klype):** syntax highlighting, autocomplete, validation, hover docs
 - **[ESLint plugin](https://www.npmjs.com/package/klype-eslint):** CSS formatting in Klype blocks
 
 ## ⚡ Quick Start
