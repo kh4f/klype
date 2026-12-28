@@ -4,9 +4,10 @@ import type { Plugin } from 'vite'
 import { extractCss } from '.'
 
 const CSS_EXTRACTABLE_FILES = /\.(ts|tsx)$/
+const CSS_BLOCK = /void `css\s(.*?)`/gs
 const VIRTUAL_PREFIX = 'virtual:klype/'
 const RESOLVED_PREFIX = `\0${VIRTUAL_PREFIX}`
-const styles = new Map<string, string>()
+const files = new Map<string, { css: string, script: string }>()
 
 export default (): Plugin => ({
 	name: 'klype-vite',
@@ -19,15 +20,15 @@ export default (): Plugin => ({
 	load(id) {
 		if (id.startsWith(RESOLVED_PREFIX)) {
 			const cssId = normalizePath(id.slice(RESOLVED_PREFIX.length))
-			return styles.get(cssId)
+			return files.get(cssId)?.css
 		}
 	},
 	transform(code, id) {
 		if (!CSS_EXTRACTABLE_FILES.test(id)) return
 		const css = extractCss(code)
 		if (!css) return
-		const cssId = normalizePath(id + '.css')
-		styles.set(cssId, css)
+		const cssId = normalizePath(id) + '.css'
+		files.set(cssId, { css, script: stripCss(code) })
 		const s = new MagicString(code)
 		s.prepend(`import '${VIRTUAL_PREFIX}${cssId}';`)
 		return { code: s.toString(), map: s.generateMap({ hires: true }) }
@@ -37,12 +38,17 @@ export default (): Plugin => ({
 		const sourceCode = await read()
 		const css = extractCss(sourceCode)
 		if (!css) return
-		const cssId = normalizePath(file + '.css')
-		const virtualId = RESOLVED_PREFIX + cssId
-		const mod = server.moduleGraph.getModuleById(virtualId)
-		styles.set(cssId, css)
-		if (mod) return [...modules, mod]
+		const cssId = normalizePath(file) + '.css'
+		const mod = server.moduleGraph.getModuleById(RESOLVED_PREFIX + cssId)
+		const script = stripCss(sourceCode)
+		const prev = files.get(cssId)
+		files.set(cssId, { css, script })
+		if (!mod) return
+		if (prev?.script === script) return [mod]
+		return [...modules, mod]
 	},
 })
+
+const stripCss = (code: string) => code.replace(CSS_BLOCK, '')
 
 const normalizePath = (p: string) => p.replace(/\\/g, '/')
