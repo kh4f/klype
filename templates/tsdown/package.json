@@ -1,6 +1,5 @@
 {
 	"name": "klype-tsdown",
-	"description": "🧩 Klype × tsdown Template",
 	"type": "module",
 	"scripts": {
 		"dev": "tsdown -w",

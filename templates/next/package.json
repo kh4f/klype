@@ -1,6 +1,5 @@
 {
 	"name": "klype-next",
-	"description": "🧩 Klype × Next.js Template",
 	"type": "module",
 	"scripts": {
 		"dev": "next",
