@@ -56,7 +56,7 @@ export default {
 
 ## 🕹️ Usage
 
-Write `` void `css ...` `` blocks in your `.ts(x)` files — they are extracted into native CSS at build time:
+Write CSS in `` void `css ...` `` blocks in your `.ts(x)` files:
 
 ```tsx
 export default function App() {
