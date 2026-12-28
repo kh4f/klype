@@ -1,12 +1,8 @@
 # 🧹 Klype × ESLint
 
-<a href="https://www.npmjs.com/package/klype-eslint"><img alt="release" src="https://img.shields.io/npm/v/klype-eslint?style=flat-square&labelColor=EB2700&color=FFDDD6&label=npm&logo=npm"></a>&nbsp;
-<a href="https://www.npmjs.com/package/klype-eslint"><img alt="downloads" src="https://img.shields.io/npm/dy/klype-eslint?style=flat-square&labelColor=EB2700&color=FFDDD6&label=%F0%9F%93%A5%20downloads"></a>&nbsp;
-<a href="https://github.com/kh4f/klype/blob/main/LICENSE"><img alt="license" src="https://img.shields.io/github/license/kh4f/klype?style=flat-square&labelColor=EB2700&color=FFDDD6&label=%F0%9F%9B%A1%EF%B8%8F%20license"></a>
-
-**CSS Formatting for Klype Blocks**
-
-## ⚙️ Setup
+[![npm](https://img.shields.io/npm/v/klype-eslint?style=flat-square&label=npm&logo=npm&labelColor=FF2F0A&color=FFE1DB)](https://www.npmjs.com/package/klype-eslint)&nbsp;
+[![downloads](https://img.shields.io/npm/dy/klype-eslint?style=flat-square&label=%F0%9F%93%A5%20downloads&labelColor=FF2F0A&color=FFE1DB)](https://www.npmjs.com/package/klype-eslint)&nbsp;
+[![license](https://img.shields.io/github/license/kh4f/klype?style=flat-square&label=%F0%9F%9B%A1%EF%B8%8F%20license&labelColor=FF2F0A&color=FFE1DB)](https://github.com/kh4f/klype/blob/main/LICENSE)
 
 ```bash
 bun a -d klype-eslint

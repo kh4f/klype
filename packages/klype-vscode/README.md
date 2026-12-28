@@ -1,12 +1,8 @@
 # 💻 Klype × VS Code
 
-<a href="https://marketplace.visualstudio.com/items?itemName=kh4f.klype"><img alt="release" src="https://img.shields.io/github/v/tag/kh4f/klype?filter=klype-vscode%40*&style=flat-square&labelColor=EB2700&color=FFDDD6&label=%F0%9F%8F%B7%EF%B8%8F%20release"></a>&nbsp;
-<a href="https://code.visualstudio.com/updates/v1_136"><img alt="VS Code" src="https://img.shields.io/badge/%3E%3D1.136.0-007ACC?style=flat-square&labelColor=EB2700&color=FFDDD6&label=%F0%9F%92%BB%EF%B8%8F%20VS%20Code"></a>&nbsp;
-<a href="https://github.com/kh4f/klype/blob/main/LICENSE"><img alt="license" src="https://img.shields.io/github/license/kh4f/klype?style=flat-square&labelColor=EB2700&color=FFDDD6&label=%F0%9F%9B%A1%EF%B8%8F%20license"></a>
-
-**CSS Language Support for Klype Blocks**
-
-## ✨ Features
+[![release](https://img.shields.io/github/v/tag/kh4f/klype?filter=klype-vscode%40*&style=flat-square&label=%F0%9F%8F%B7%EF%B8%8F%20release&labelColor=FF2F0A&color=FFE1DB)](https://marketplace.visualstudio.com/items?itemName=kh4f.klype)&nbsp;
+[![VS Code](https://img.shields.io/badge/%3E%3D1.136.0-007ACC?style=flat-square&label=%F0%9F%92%BB%EF%B8%8F%20VS%20Code&labelColor=FF2F0A&color=FFE1DB)](https://code.visualstudio.com/updates/v1_136)&nbsp;
+[![license](https://img.shields.io/github/license/kh4f/klype?style=flat-square&label=%F0%9F%9B%A1%EF%B8%8F%20license&labelColor=FF2F0A&color=FFE1DB)](https://github.com/kh4f/klype/blob/main/LICENSE)
 
 - **Syntax highlighting:** native CSS syntax highlighting
 - **Autocomplete:** CSS property, value, and snippet suggestions
