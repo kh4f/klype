@@ -11,12 +11,7 @@ void `css
 
 	body {
 		background-color: var(--background);
-		height: 100vh;
 		overflow: hidden;
-		margin: 0;
-		display: flex;
-		justify-content: center;
-		align-items: center;
 	}
 }
 `

@@ -1,15 +1,15 @@
-export default function App() {
-	return <h1 className='title'>Klype<br/>Next</h1>
+export default function Page() {
+	return <h1 className='title'>Klype</h1>
 }
 
 void `css
 .title {
+	font-family: sans-serif;
 	font-size: 14rem;
-	font-family: 'Tiny5', sans-serif;
+	font-weight: 900;
 	color: var(--foreground);
 	text-align: center;
 	text-transform: uppercase;
-	letter-spacing: -1rem;
-	line-height: 0.7;
+	letter-spacing: -1.5rem;
 }
 `
