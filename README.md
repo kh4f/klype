@@ -8,7 +8,7 @@
 
 ## 👀 Overview
 
-**Klype** /klaɪp/ is a lightweight compile-time CSS-in-TS toolkit that extracts `` void `css ...` `` blocks from `.ts(x)` files into native CSS.
+**Klype** /klaɪp/ is a lightweight **compile-time CSS-in-TS toolkit** that extracts `` void `css ...` `` blocks from `.ts(x)` files into native CSS.
 
 - **Zero-runtime:** CSS extracted at build time — no runtime JS
 - **Zero-import:** no extra imports required in source files
