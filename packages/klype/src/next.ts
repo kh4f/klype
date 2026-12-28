@@ -4,7 +4,7 @@ import { join, resolve, relative, dirname } from 'node:path'
 
 import type { NextConfig } from 'next'
 
-import { extractCss } from './'
+import { extractCss } from '.'
 
 export const klypeTurboRule: Required<Required<NextConfig>['turbopack']>['rules'] = {
 	'*': {
