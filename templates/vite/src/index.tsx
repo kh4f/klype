@@ -2,7 +2,7 @@ import { createRoot } from 'react-dom/client'
 
 import App from '@/app'
 
-createRoot(document.getElementById('root')!).render(<App/>)
+createRoot(document.getElementById('app')!).render(<App/>)
 
 void `css
 :root {
