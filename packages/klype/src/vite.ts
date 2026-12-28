@@ -39,13 +39,13 @@ export default (): Plugin => ({
 		const css = extractCss(sourceCode)
 		if (!css) return
 		const cssId = normalizePath(file) + '.css'
-		const mod = server.moduleGraph.getModuleById(RESOLVED_PREFIX + cssId)
+		const cssModule = server.moduleGraph.getModuleById(RESOLVED_PREFIX + cssId)
 		const script = stripCss(sourceCode)
-		const prev = files.get(cssId)
+		const prevEntry = files.get(cssId)
 		files.set(cssId, { css, script })
-		if (!mod) return
-		if (prev?.script === script) return [mod]
-		return [...modules, mod]
+		if (!cssModule) return
+		if (prevEntry?.script === script) return [cssModule]
+		return [...modules, cssModule]
 	},
 })
 
