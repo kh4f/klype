@@ -1,8 +1,8 @@
 # 🪶 Klype
 
-[![npm](https://img.shields.io/npm/v/klype?style=flat-square&label=npm&logo=npm&labelColor=FF2F0A&color=FBE0DA)](https://www.npmjs.com/package/klype)&nbsp;
-[![downloads](https://img.shields.io/npm/dy/klype?style=flat-square&label=%F0%9F%93%A5%20downloads&labelColor=FF2F0A&color=FBE0DA)](https://www.npmjs.com/package/klype)&nbsp;
-[![license](https://img.shields.io/github/license/kh4f/klype?style=flat-square&label=%F0%9F%9B%A1%EF%B8%8F%20license&labelColor=FF2F0A&color=FBE0DA)](https://github.com/kh4f/klype/blob/main/LICENSE)
+[![npm](https://img.shields.io/npm/v/klype?style=flat-square&label=npm&logo=npm&labelColor=FF2F0A&color=FFE1DB)](https://www.npmjs.com/package/klype)&nbsp;
+[![downloads](https://img.shields.io/npm/dy/klype?style=flat-square&label=%F0%9F%93%A5%20downloads&labelColor=FF2F0A&color=FFE1DB)](https://www.npmjs.com/package/klype)&nbsp;
+[![license](https://img.shields.io/github/license/kh4f/klype?style=flat-square&label=%F0%9F%9B%A1%EF%B8%8F%20license&labelColor=FF2F0A&color=FFE1DB)](https://github.com/kh4f/klype/blob/main/LICENSE)
 
 ![demo](https://raw.githubusercontent.com/kh4f/klype/refs/heads/assets/demo.avif)
 
