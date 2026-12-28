@@ -9,18 +9,18 @@
 		"prepare": "bunx tskeep"
 	},
 	"dependencies": {
-		"next": "^16.4.2",
+		"next": "^16.5.3",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1"
 	},
 	"devDependencies": {
-		"@eslint-react/eslint-plugin": "^5.28.1",
-		"@kh4f/eslint-config": "^0.7.0",
-		"@next/eslint-plugin-next": "^16.4.2",
-		"@types/node": "^26.6.5",
-		"@types/react": "^19.3.0",
+		"@eslint-react/eslint-plugin": "^5.30.10",
+		"@kh4f/eslint-config": "^0.9.2",
+		"@next/eslint-plugin-next": "^16.5.3",
+		"@types/node": "^26.6.12",
+		"@types/react": "^19.3.4",
 		"@types/react-dom": "^19.3.0",
-		"eslint": "^10.9.1",
+		"eslint": "^10.17.0",
 		"eslint-plugin-react-hooks": "^7.1.1",
 		"typescript": "^6.0.3",
 		"klype": "workspace:*",
