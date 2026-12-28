@@ -1,25 +1,10 @@
-<div align="center">
-	<picture>
-		<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kh4f/klype/refs/heads/assets/logo-dark.png">
-		<img alt="logo" src="https://raw.githubusercontent.com/kh4f/klype/refs/heads/assets/logo-light.png">
-	</picture>
-	<br>
-	<b>🪶 Lightest Compile-Time CSS-in-TS</b>
-	<br><br>
-	<p>
-		<a href="https://www.npmjs.com/package/klype"><img alt="release" src="https://img.shields.io/npm/v/klype?style=flat-square&labelColor=FF2F0A&color=FBE0DA&label=npm&logo=npm"></a>&nbsp;
-		<a href="https://www.npmjs.com/package/klype"><img alt="downloads" src="https://img.shields.io/npm/dy/klype?style=flat-square&labelColor=FF2F0A&color=FBE0DA&label=%F0%9F%93%A5%20downloads"></a>&nbsp;
-		<a href="https://github.com/kh4f/klype/blob/main/LICENSE"><img alt="license" src="https://img.shields.io/github/license/kh4f/klype?style=flat-square&labelColor=FF2F0A&color=FBE0DA&label=%F0%9F%9B%A1%EF%B8%8F%20license"></a>
-	</p>
-	<b>
-		<a href="#-overview">Overview</a>&nbsp; •&nbsp;
-		<a href="#-quick-start">Quick Start</a>&nbsp; •&nbsp;
-		<a href="#%EF%B8%8F-setup">Setup</a>&nbsp; •&nbsp;
-		<a href="#%EF%B8%8F-usage">Usage</a>
-	</b>
-	<br><br>
-	<img alt="demo" src="https://raw.githubusercontent.com/kh4f/klype/refs/heads/assets/demo.png">
-</div>
+# 🪶 Klype
+
+[![npm](https://img.shields.io/npm/v/klype?style=flat-square&label=npm&logo=npm&labelColor=FF2F0A&color=FBE0DA)](https://www.npmjs.com/package/klype)&nbsp;
+[![downloads](https://img.shields.io/npm/dy/klype?style=flat-square&label=%F0%9F%93%A5%20downloads&labelColor=FF2F0A&color=FBE0DA)](https://www.npmjs.com/package/klype)&nbsp;
+[![license](https://img.shields.io/github/license/kh4f/klype?style=flat-square&label=%F0%9F%9B%A1%EF%B8%8F%20license&labelColor=FF2F0A&color=FBE0DA)](https://github.com/kh4f/klype/blob/main/LICENSE)
+
+![demo](https://raw.githubusercontent.com/kh4f/klype/refs/heads/assets/demo.png)
 
 ## 👀 Overview
 
