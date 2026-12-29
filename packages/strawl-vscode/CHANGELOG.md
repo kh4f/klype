@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.0
+
+### 🚨 BREAKING CHANGES
+- **Extension renamed**: the Marketplace extension identifier is now `kh4f.strawl`, with Strawl branding and CSS support. [🡥](https://github.com/kh4f/strawl/commit/767b30690e7445536b537bc5caaeebdd5f3c4028)
+
+**<sub>2026-12-29&ensp;•&ensp;[Diff](https://github.com/kh4f/strawl/compare/voicss-vscode@0.3.2...strawl-vscode@1.0.0)</sub>**
+
 ## v0.3.2
 
 ### 📋 Docs
