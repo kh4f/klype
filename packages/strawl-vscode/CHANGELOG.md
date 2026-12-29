@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.1
+
+### 🩹 Fixes
+- **Fixed Marketplace banner text contrast**: the title and description are now readable on the white banner. [🡥](https://github.com/kh4f/strawl/commit/0aa99d43a8d6e153cdc1c6242e1c825c4feae572)
+
+**<sub>2026-12-29&ensp;•&ensp;[Diff](https://github.com/kh4f/strawl/compare/strawl-vscode@1.0.0...strawl-vscode@1.0.1)</sub>**
+
 ## v1.0.0
 
 ### 🚨 BREAKING CHANGES

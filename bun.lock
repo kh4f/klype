@@ -49,7 +49,7 @@
     },
     "packages/strawl-vscode": {
       "name": "strawl-vscode",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "devDependencies": {
         "@types/vscode": "^1.136.0",
         "@vscode/emmet-helper": "^2.11.0",

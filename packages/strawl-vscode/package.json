@@ -1,7 +1,7 @@
 {
 	"name": "strawl-vscode",
 	"displayName": "Strawl",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "🪶 CSS Language Support for Strawl Blocks",
 	"author": "kh4f",
 	"publisher": "kh4f",
