@@ -22,7 +22,7 @@
     },
     "packages/strawl": {
       "name": "strawl",
-      "version": "0.2.1",
+      "version": "1.0.0",
       "dependencies": {
         "magic-string": "^1.5.3",
       },

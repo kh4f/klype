@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.0.0
+
+### 🚨 BREAKING CHANGES
+- **Renamed Voicss to Strawl**: the package is now `strawl`; use `strawl/vite`, `strawl/next`, and `strawlTurboRule` in project configs. [🡥](https://github.com/kh4f/strawl/commit/767b30690e7445536b537bc5caaeebdd5f3c4028)
+
+### 🩹 Fixes
+- **HMR for entry-file**: editing a Strawl CSS block in a Vite entry file now updates the extracted CSS without a full page reload. [🡥](https://github.com/kh4f/strawl/commit/b6b714fd7b124818462a70f5fcf3657d501751ba)
+
+**<sub>2026-12-29&ensp;•&ensp;[Diff](https://github.com/kh4f/strawl/compare/voicss@0.2.1...strawl@1.0.0)</sub>**
+
 ## v0.2.1
 
 ### 📋 Docs
