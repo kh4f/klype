@@ -30,11 +30,9 @@ jobs:
         if: env.PACKAGE != 'strawl-vscode'
         working-directory: packages/${{ env.PACKAGE }}
 
-      - run: bun pack && bun vsce publish --packagePath dist/*.vsix
+      - run: bun pack && bun vsce publish --oidc --packagePath dist/*.vsix
         if: env.PACKAGE == 'strawl-vscode'
         working-directory: packages/${{ env.PACKAGE }}
-        env:
-          VSCE_PAT: ${{ secrets.VSCE_PAT }}
 
       - run: |
           awk '/^## /{found++; next} found==1' CHANGELOG.md |
