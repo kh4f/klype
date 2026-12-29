@@ -7,7 +7,7 @@ interface StrawlEslintPlugin extends Plugin {
 }
 
 const plugin: Plugin = {
-	meta: { name: 'strawl-eslint', version: '0.0.0' },
+	meta: { name: 'strawl-eslint', version: '1.0.0' },
 	rules: {
 		indent,
 		spacing,
