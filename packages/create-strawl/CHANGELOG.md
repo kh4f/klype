@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.0
+
+### 🚨 BREAKING CHANGES
+- **Renamed `create-voicss` to `create-strawl`**: run `bun create strawl` to scaffold a project; generated templates now use Strawl package names. [🡥](https://github.com/kh4f/strawl/commit/767b30690e7445536b537bc5caaeebdd5f3c4028)
+
+**<sub>2026-12-29&ensp;•&ensp;[Diff](https://github.com/kh4f/strawl/compare/create-voicss@0.1.5...create-strawl@1.0.0)</sub>**
+
 ## v0.1.5
 
 ### 🩹 Fixes
