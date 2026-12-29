@@ -27,11 +27,11 @@ jobs:
       - run: bun run build
 
       - run: npm stage publish
-        if: env.PACKAGE != 'klype-vscode'
+        if: env.PACKAGE != 'strawl-vscode'
         working-directory: packages/${{ env.PACKAGE }}
 
       - run: bun pack && bun vsce publish --packagePath dist/*.vsix
-        if: env.PACKAGE == 'klype-vscode'
+        if: env.PACKAGE == 'strawl-vscode'
         working-directory: packages/${{ env.PACKAGE }}
         env:
           VSCE_PAT: ${{ secrets.VSCE_PAT }}

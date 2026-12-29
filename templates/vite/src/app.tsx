@@ -1,5 +1,5 @@
 export default function App() {
-	return <h1 className='title'>Klype</h1>
+	return <h1 className='title'>Strawl</h1>
 }
 
 void `css

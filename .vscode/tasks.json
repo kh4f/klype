@@ -1,8 +1,8 @@
 {
 	"version": "2.0.0",
 	"tasks": [{
-		"label": "build klype-vscode",
+		"label": "build strawl-vscode",
 		"type": "shell",
-		"command": "bun -F klype-vscode build",
+		"command": "bun -F strawl-vscode build",
 	}]
 }

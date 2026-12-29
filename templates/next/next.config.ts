@@ -1,8 +1,8 @@
-import { klypeTurboRule } from 'klype/next'
+import { strawlTurboRule } from 'strawl/next'
 import type { NextConfig } from 'next'
 
 export default {
-	turbopack: { rules: { ...klypeTurboRule } },
+	turbopack: { rules: { ...strawlTurboRule } },
 	agentRules: false,
 	experimental: { agentUpgrade: false },
 } satisfies NextConfig

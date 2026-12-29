@@ -19,7 +19,7 @@ export function activate(context: ExtensionContext) {
 		debug: { module: serverModule, transport: TransportKind.ipc },
 	}
 
-	client = new LanguageClient('klype-language-server', 'Klype Language Server', serverOptions, clientOptions)
+	client = new LanguageClient('strawl-language-server', 'Strawl Language Server', serverOptions, clientOptions)
 	void client.start()
 }
 

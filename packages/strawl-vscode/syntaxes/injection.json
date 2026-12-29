@@ -1,5 +1,5 @@
 {
-	"scopeName": "klype.css.injection",
+	"scopeName": "strawl.css.injection",
 	"injectionSelector": "L:source",
 	"patterns": [{
 		"begin": "(?<=^\\s*?void `css\\b)",

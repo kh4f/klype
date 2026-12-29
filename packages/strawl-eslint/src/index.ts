@@ -2,12 +2,12 @@ import type { Plugin, ConfigObject } from '@eslint/core'
 
 import { indent, noMultipleEmptyLines, quoteStyle, spacing } from './rules'
 
-interface KlypeEslintPlugin extends Plugin {
+interface StrawlEslintPlugin extends Plugin {
 	configs: { recommended: ConfigObject }
 }
 
 const plugin: Plugin = {
-	meta: { name: 'klype-eslint', version: '0.0.0' },
+	meta: { name: 'strawl-eslint', version: '0.0.0' },
 	rules: {
 		indent,
 		spacing,
@@ -17,14 +17,14 @@ const plugin: Plugin = {
 }
 
 plugin.configs = { recommended: {
-	plugins: { klype: plugin },
+	plugins: { strawl: plugin },
 	rules: {
-		'klype/indent': 'error',
-		'klype/spacing': 'error',
-		'klype/quote-style': ['error', 'single'],
-		'klype/no-multiple-empty-lines': 'error',
+		'strawl/indent': 'error',
+		'strawl/spacing': 'error',
+		'strawl/quote-style': ['error', 'single'],
+		'strawl/no-multiple-empty-lines': 'error',
 		'@typescript-eslint/no-meaningless-void-operator': 'off',
 	},
 } }
 
-export default plugin as KlypeEslintPlugin
+export default plugin as StrawlEslintPlugin

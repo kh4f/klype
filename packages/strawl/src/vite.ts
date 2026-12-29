@@ -5,12 +5,12 @@ import { extractCss } from '.'
 
 const CSS_EXTRACTABLE_FILES = /\.(ts|tsx)$/
 const CSS_BLOCK = /void `css\s(.*?)`/gs
-const VIRTUAL_PREFIX = 'virtual:klype/'
+const VIRTUAL_PREFIX = 'virtual:strawl/'
 const RESOLVED_PREFIX = `\0${VIRTUAL_PREFIX}`
 const files = new Map<string, { css: string, script: string }>()
 
 export default (): Plugin => ({
-	name: 'klype-vite',
+	name: 'strawl-vite',
 	enforce: 'pre',
 
 	resolveId(id) {

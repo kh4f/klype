@@ -1,15 +1,15 @@
 {
-	"name": "klype-vscode",
-	"displayName": "Klype",
+	"name": "strawl-vscode",
+	"displayName": "Strawl",
 	"version": "0.3.2",
-	"description": "🪶 CSS Language Support for Klype Blocks",
+	"description": "🪶 CSS Language Support for Strawl Blocks",
 	"author": "kh4f",
 	"publisher": "kh4f",
 	"license": "MIT",
-	"repository": "https://github.com/kh4f/klype",
-	"homepage": "https://github.com/kh4f/klype/tree/main/packages/klype-vscode",
-	"bugs": "https://github.com/kh4f/klype/issues",
-	"keywords": ["klype", "css-in-ts", "css-in-js", "typescript", "syntax-highlighting"],
+	"repository": "https://github.com/kh4f/strawl",
+	"homepage": "https://github.com/kh4f/strawl/tree/main/packages/strawl-vscode",
+	"bugs": "https://github.com/kh4f/strawl/issues",
+	"keywords": ["strawl", "css-in-ts", "css-in-js", "typescript", "syntax-highlighting"],
 	"categories": ["Programming Languages", "Formatters", "Snippets", "Linters"],
 	"galleryBanner": {
 		"color": "#ffffff",
@@ -24,7 +24,7 @@
 	"activationEvents": ["onLanguage:typescript", "onLanguage:typescriptreact"],
 	"contributes": {
 		"grammars": [{
-			"scopeName": "klype.css.injection",
+			"scopeName": "strawl.css.injection",
 			"path": "syntaxes/injection.json",
 			"injectTo": ["source.ts", "source.tsx"],
 			"embeddedLanguages": {
@@ -36,8 +36,8 @@
 		"build": "tsdown",
 		"lint": "bun check && eslint",
 		"pack": "vsce package --no-dependencies --out dist",
-		"prepack": "cp ../../LICENSE . && sed -i 's/\"name\": \"klype-vscode\"/\"name\": \"klype\"/' package.json",
-		"postpack": "rm LICENSE && sed -i 's/\"name\": \"klype\"/\"name\": \"klype-vscode\"/' package.json"
+		"prepack": "cp ../../LICENSE . && sed -i 's/\"name\": \"strawl-vscode\"/\"name\": \"strawl\"/' package.json",
+		"postpack": "rm LICENSE && sed -i 's/\"name\": \"strawl\"/\"name\": \"strawl-vscode\"/' package.json"
 	},
 	"devDependencies": {
 		"@types/vscode": "^1.136.0",

@@ -1,0 +1,21 @@
+{
+	"name": "create-strawl",
+	"version": "0.1.5",
+	"description": "🪄 Strawl Project Scaffolder",
+	"author": "kh4f",
+	"license": "MIT",
+	"repository": "https://github.com/kh4f/strawl",
+	"homepage": "https://github.com/kh4f/strawl/tree/main/packages/create-strawl",
+	"bugs": "https://github.com/kh4f/strawl/issues",
+	"keywords": ["strawl", "strawl-template", "project-generator", "scaffold", "starter"],
+	"files": ["dist"],
+	"bin": "dist/index.mjs",
+	"scripts": {
+		"build": "tsdown",
+		"lint": "bun check && eslint"
+	},
+	"dependencies": {
+		"@clack/prompts": "^1.9.1",
+		"giget": "^3.3.2"
+	}
+}

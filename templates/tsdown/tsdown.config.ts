@@ -1,6 +1,6 @@
 import { defineConfig } from 'tsdown'
-import klype from 'klype/vite'
+import strawl from 'strawl/vite'
 
 export default defineConfig({
-	plugins: [klype()],
+	plugins: [strawl()],
 })

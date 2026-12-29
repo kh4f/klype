@@ -1,12 +1,12 @@
 {
-	"name": "klype",
+	"name": "strawl",
 	"version": "0.2.1",
 	"description": "🪶 Lightest Compile-Time CSS-in-TS",
 	"author": "kh4f",
 	"license": "MIT",
-	"repository": "https://github.com/kh4f/klype",
-	"homepage": "https://github.com/kh4f/klype",
-	"bugs": "https://github.com/kh4f/klype/issues",
+	"repository": "https://github.com/kh4f/strawl",
+	"homepage": "https://github.com/kh4f/strawl",
+	"bugs": "https://github.com/kh4f/strawl/issues",
 	"keywords": ["css-in-ts", "compile-time-css", "zero-runtime-css", "vite-plugin", "next-plugin"],
 	"files": ["dist", "README.md"],
 	"exports": {
