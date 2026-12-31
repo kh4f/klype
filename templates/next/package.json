@@ -6,7 +6,7 @@
 		"build": "next build",
 		"preview": "next start",
 		"lint": "bun check && eslint",
-		"prepare": "bunx tskeep"
+		"prepare": "bunx nexles"
 	},
 	"dependencies": {
 		"next": "^16.5.3",
